@@ -7,9 +7,10 @@ ER図
 erDiagram
 
 users ||--o{ posts: ""
+users ||--o{ comments: ""
 contents ||--o{ posts: ""
 posts ||--o{ comments: ""
-users ||--o{ comments: ""
+posts }o--o{ tags: ""
 
 users {
   string id
@@ -34,5 +35,11 @@ comments {
   string coment
   string user_id
   string post_id
+  string tag_id
+}
+
+tags {
+  string id
+  string name
 }
 ```
