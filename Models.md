@@ -26,6 +26,7 @@ contents {
 posts {
   string id
   string title
+  string description
   string content_id
   string user_id
 }
