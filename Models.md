@@ -28,6 +28,7 @@ contents {
   string id
   string title
   string url
+  string channel_id
 }
 
 posts {
