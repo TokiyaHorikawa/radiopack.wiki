@@ -8,6 +8,7 @@ erDiagram
 
 users ||--o{ posts: ""
 users ||--o{ comments: ""
+channel ||--o{ contents: ""
 contents ||--o{ posts: ""
 posts ||--o{ comments: ""
 posts }o--o{ tags: ""
@@ -15,6 +16,12 @@ posts }o--o{ tags: ""
 users {
   string id
   string name
+}
+
+channels {
+  string id
+  string title
+  string url
 }
 
 contents {
