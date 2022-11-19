@@ -21,6 +21,7 @@ users {
 channels {
   string id PK
   string title
+  string description
   string url
 }
 
