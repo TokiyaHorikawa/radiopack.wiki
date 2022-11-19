@@ -11,7 +11,8 @@ users ||--o{ comments: ""
 channels ||--o{ contents: ""
 contents ||--o{ posts: ""
 posts ||--o{ comments: ""
-posts }o--o{ tags: ""
+posts }o--o{ post_tags: ""
+tags }o--o{ post_tags: ""
 
 users {
   string id PK
@@ -46,6 +47,11 @@ comments {
   string user_id FK
   string post_id FK
   string tag_id FK
+}
+
+post_tags {
+  string post_id
+  string tag_id
 }
 
 tags {
