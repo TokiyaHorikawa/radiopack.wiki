@@ -8,7 +8,7 @@ erDiagram
 
 users ||--o{ posts: ""
 users ||--o{ comments: ""
-channel ||--o{ contents: ""
+channels ||--o{ contents: ""
 contents ||--o{ posts: ""
 posts ||--o{ comments: ""
 posts }o--o{ tags: ""
