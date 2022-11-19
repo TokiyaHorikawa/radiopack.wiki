@@ -28,23 +28,23 @@ contents {
   string id
   string title
   string url
-  string channel_id
+  string channel_id FK
 }
 
 posts {
   string id
   string title
   string description
-  string content_id
-  string user_id
+  string content_id FK
+  string user_id FK
 }
 
 comments {
   string id
   string coment
-  string user_id
-  string post_id
-  string tag_id
+  string user_id FK
+  string post_id FK
+  string tag_id FK
 }
 
 tags {
